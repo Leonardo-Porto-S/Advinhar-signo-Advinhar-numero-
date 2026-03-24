@@ -1,0 +1,61 @@
+def começo():
+    print('\nD E S C R U B A   S E U   S I G N O  !\n')
+
+    dia = int(input('Digite o dia do seu nascimento: '))
+    mes = int(input('Digite o mes do seu nascimento: \n'))
+
+    if (21 <= dia and mes == 3) or (20 >= dia and mes == 4):
+        print('Seu signo é Aries')
+
+    elif (21 <= dia and mes == 4) or (20 >= dia and mes == 5):
+        print('Seu signo é Touro')
+
+    elif (21 <= dia and mes == 5) or (20 >= dia and mes == 6):
+        print('Seu signo é Gemeos')
+
+    elif (23 <= dia and mes == 6) or (22 >= dia and mes == 7):
+        print('Seu signo é Cancer')
+
+    elif (23 <= dia and mes == 7) or (22 >= dia and mes == 8):
+        print('Seu signo é Leao')
+
+    elif (23 <= dia and mes == 8) or (22 >= dia and mes == 9):
+        print('Seu signo é Virgem')
+
+    elif (23 <= dia and mes == 9) or (22 >= dia and mes == 10):
+        print('Seu signo é Libra')
+        
+    elif (23 <= dia and mes == 10) or (21 >= dia and mes == 11):
+        print('Seu signo é Escorpião')
+
+    elif (22 <= dia and mes == 11) or (21 >= dia and mes == 12):
+        print('Seu signo é Sagitario')
+
+    elif (22 <= dia and mes == 12) or (20 >= dia and mes == 1):
+        print('Seu signo é Capricornio')
+
+    elif (21 <= dia and mes == 1) or (19 >= dia and mes == 2):
+        print('Seu signo é Aquario')
+
+    elif (19 <= dia and mes == 2) or (20 >= dia and mes == 3):
+        print('Seu signo é Peixes')
+    else:
+        print('Opção Invalida, Tente novamente!')
+    começar_de_novo()
+
+def começar_de_novo():
+    escolha = input('\nDeseja refazer o programa? (S/N)')
+
+    if escolha == 'S':
+        começo()
+    else:
+        print('\nfinalizando programa!')
+
+def main():
+    começo()
+    
+
+
+if __name__ == "__main__":
+    main()
+
